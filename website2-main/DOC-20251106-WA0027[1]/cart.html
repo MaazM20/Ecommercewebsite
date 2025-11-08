@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShopEase — Cart</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">ShopEase</div>
+      <div class="search">
+        <input id="searchInputCart" placeholder="Search..." />
+        <button>Search</button>
+      </div>
+      <nav class="nav-actions">
+        <a href="index.html">Home</a>
+        <a href="cart.html" class="cart">
+          <svg class="cart-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          Cart
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cart-main">
+    <div class="container">
+      <h2>Your Shopping Cart</h2>
+      <div id="cartItems" class="cart-items"></div>
+      <div class="cart-summary" id="cartSummary">
+        <p>Cart is empty.</p>
+      </div>
+      
+      <!-- Checkout Section -->
+      <div id="checkoutSection" class="checkout-section" style="display: none;">
+        <h2>Checkout</h2>
+        
+        <!-- Delivery Information -->
+        <div class="checkout-form-section">
+          <h3>Delivery Information</h3>
+          <div class="form-group">
+            <label for="deliveryName">Full Name *</label>
+            <input type="text" id="deliveryName" placeholder="Enter your full name" required />
+          </div>
+          <div class="form-group">
+            <label for="deliveryAddress">Address *</label>
+            <input type="text" id="deliveryAddress" placeholder="Street address" required />
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="deliveryCity">City *</label>
+              <input type="text" id="deliveryCity" placeholder="City" required />
+            </div>
+            <div class="form-group">
+              <label for="deliveryZip">ZIP Code *</label>
+              <input type="text" id="deliveryZip" placeholder="ZIP" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="deliveryPhone">Phone Number *</label>
+            <input type="tel" id="deliveryPhone" placeholder="Phone number" required />
+          </div>
+          <div class="form-group">
+            <label for="deliveryMethod">Delivery Method *</label>
+            <select id="deliveryMethod" required>
+              <option value="">Select delivery method</option>
+              <option value="standard">Standard Delivery (5-7 business days) - Free</option>
+              <option value="express">Express Delivery (2-3 business days) - $9.99</option>
+              <option value="overnight">Overnight Delivery (Next business day) - $19.99</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Payment Method -->
+        <div class="checkout-form-section">
+          <h3>Payment Method</h3>
+          <div class="payment-methods">
+            <div class="payment-option">
+              <input type="radio" id="paymentCard" name="paymentMethod" value="card" checked />
+              <label for="paymentCard">Credit/Debit Card</label>
+            </div>
+            <div class="payment-option">
+              <input type="radio" id="paymentPaypal" name="paymentMethod" value="paypal" />
+              <label for="paymentPaypal">PayPal</label>
+            </div>
+            <div class="payment-option">
+              <input type="radio" id="paymentCash" name="paymentMethod" value="cash" />
+              <label for="paymentCash">Cash on Delivery</label>
+            </div>
+          </div>
+
+          <!-- Card Details (shown when card is selected) -->
+          <div id="cardDetails" class="card-details">
+            <div class="form-group">
+              <label for="cardNumber">Card Number *</label>
+              <input type="text" id="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="cardExpiry">Expiry Date *</label>
+                <input type="text" id="cardExpiry" placeholder="MM/YY" maxlength="5" />
+              </div>
+              <div class="form-group">
+                <label for="cardCVV">CVV *</label>
+                <input type="text" id="cardCVV" placeholder="123" maxlength="4" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="cardName">Name on Card *</label>
+              <input type="text" id="cardName" placeholder="Cardholder name" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Order Summary -->
+        <div class="checkout-form-section">
+          <h3>Order Summary</h3>
+          <div id="orderSummary" class="order-summary"></div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="checkout-actions">
+          <button class="btn btn-secondary" onclick="goBackToCart()">Back to Cart</button>
+          <button class="btn btn-primary" onclick="placeOrder()">Place Order</button>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Get to Know Us</h3>
+          <ul>
+            <li><a href="#">About ShopEase</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Releases</a></li>
+            <li><a href="#">ShopEase Science</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Connect with Us</h3>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Make Money with Us</h3>
+          <ul>
+            <li><a href="#">Sell on ShopEase</a></li>
+            <li><a href="#">Sell under ShopEase Accelerator</a></li>
+            <li><a href="#">Become an Affiliate</a></li>
+            <li><a href="#">Advertise Your Products</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Let Us Help You</h3>
+          <ul>
+            <li><a href="#">Your Account</a></li>
+            <li><a href="#">Returns Centre</a></li>
+            <li><a href="#">100% Purchase Protection</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-logo">
+          <span class="logo">ShopEase</span>
+        </div>
+        <div class="footer-links">
+          <a href="#">Conditions of Use</a>
+          <a href="#">Privacy Notice</a>
+          <a href="#">Interest-Based Ads</a>
+        </div>
+        <div class="footer-copyright">
+          <p>&copy; 2024 ShopEase. All rights reserved. Built with HTML, CSS & JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script>renderCartPage();</script>
+</body>
+</html>

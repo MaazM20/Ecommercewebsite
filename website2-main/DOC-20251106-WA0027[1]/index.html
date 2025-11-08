@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ShopEase — Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="logo">ShopEase</div>
+      <div class="search">
+        <input id="searchInput" placeholder="Search for products, brands and more" />
+        <button id="searchBtn">Search</button>
+      </div>
+      <nav class="nav-actions">
+        <a href="cart.html" class="cart">
+          <svg class="cart-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <path d="M16 10a4 4 0 0 1-8 0"></path>
+          </svg>
+          Cart (<span id="cartCount">0</span>)
+        </a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1 class="hero-title">Great deals, everyday — discover something new</h1>
+          <p class="hero-subtitle">Hand-picked products. Simple checkout. Fast browsing.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn-hero btn-hero-primary">Shop Now</a>
+            <a href="#products" class="btn-hero btn-hero-secondary">Browse Products</a>
+          </div>
+        </div>
+        <div class="hero-features">
+          <div class="hero-feature">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 7h-4M4 7h4m12 0v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7m12 0V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v2"></path>
+            </svg>
+            <span>Free Shipping</span>
+          </div>
+          <div class="hero-feature">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <span>Secure Payment</span>
+          </div>
+          <div class="hero-feature">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+              <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            <span>Easy Returns</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="container">
+        <div class="products-grid" id="productList">
+          <article class="product-card" data-product-id="1" data-product-name="Wireless Noise-Cancelling Headphones" data-product-desc="Comfortable over-ear headphones with 30hr battery">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop&q=80" alt="Wireless Noise-Cancelling Headphones" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>Wireless Noise-Cancelling Headphones</h3>
+              <p class="muted">Comfortable over-ear headphones with 30hr battery</p>
+              <p class="price">$129.99</p>
+              <button class="btn btn-primary" data-product-id="1" data-product-name="Wireless Noise-Cancelling Headphones" data-product-price="129.99" data-product-image="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="2" data-product-name="Smartwatch Series 5" data-product-desc="Fitness tracking, notifications, long battery life">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop&q=80" alt="Smartwatch Series 5" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>Smartwatch Series 5</h3>
+              <p class="muted">Fitness tracking, notifications, long battery life</p>
+              <p class="price">$199.00</p>
+              <button class="btn btn-primary" data-product-id="2" data-product-name="Smartwatch Series 5" data-product-price="199.00" data-product-image="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="3" data-product-name="Mechanical Gaming Keyboard" data-product-desc="RGB backlit, tactile switches">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&h=400&fit=crop&q=80" alt="Mechanical Gaming Keyboard" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>Mechanical Gaming Keyboard</h3>
+              <p class="muted">RGB backlit, tactile switches</p>
+              <p class="price">$89.50</p>
+              <button class="btn btn-primary" data-product-id="3" data-product-name="Mechanical Gaming Keyboard" data-product-price="89.50" data-product-image="https://images.unsplash.com/photo-1541140532154-b024d705b90a?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="4" data-product-name="4K Ultra HD Monitor" data-product-desc="27 inch, HDR, 60Hz">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400&h=400&fit=crop&q=80" alt="4K Ultra HD Monitor" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>4K Ultra HD Monitor</h3>
+              <p class="muted">27 inch, HDR, 60Hz</p>
+              <p class="price">$329.99</p>
+              <button class="btn btn-primary" data-product-id="4" data-product-name="4K Ultra HD Monitor" data-product-price="329.99" data-product-image="https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="5" data-product-name="Portable Bluetooth Speaker" data-product-desc="Water-resistant, 12hr playtime">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop&q=80" alt="Portable Bluetooth Speaker" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>Portable Bluetooth Speaker</h3>
+              <p class="muted">Water-resistant, 12hr playtime</p>
+              <p class="price">$49.99</p>
+              <button class="btn btn-primary" data-product-id="5" data-product-name="Portable Bluetooth Speaker" data-product-price="49.99" data-product-image="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="6" data-product-name="USB-C Fast Charger" data-product-desc="65W PD, compact">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&h=400&fit=crop&q=80" alt="USB-C Fast Charger" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>USB-C Fast Charger</h3>
+              <p class="muted">65W PD, compact</p>
+              <p class="price">$24.99</p>
+              <button class="btn btn-primary" data-product-id="6" data-product-name="USB-C Fast Charger" data-product-price="24.99" data-product-image="https://images.unsplash.com/photo-1583394838336-acd977736f90?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="7" data-product-name="Wireless Gaming Mouse" data-product-desc="Ergonomic design, 16000 DPI sensor">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop&q=80" alt="Wireless Gaming Mouse" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>Wireless Gaming Mouse</h3>
+              <p class="muted">Ergonomic design, 16000 DPI sensor</p>
+              <p class="price">$79.99</p>
+              <button class="btn btn-primary" data-product-id="7" data-product-name="Wireless Gaming Mouse" data-product-price="79.99" data-product-image="https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="8" data-product-name="4K Webcam Pro" data-product-desc="1080p 60fps, auto-focus, built-in mic">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=400&h=400&fit=crop&q=80" alt="4K Webcam Pro" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>4K Webcam Pro</h3>
+              <p class="muted">1080p 60fps, auto-focus, built-in mic</p>
+              <p class="price">$149.99</p>
+              <button class="btn btn-primary" data-product-id="8" data-product-name="4K Webcam Pro" data-product-price="149.99" data-product-image="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="9" data-product-name="1TB NVMe SSD" data-product-desc="Ultra-fast read/write speeds, PCIe 4.0">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&h=400&fit=crop&q=80" alt="1TB NVMe SSD" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>1TB NVMe SSD</h3>
+              <p class="muted">Ultra-fast read/write speeds, PCIe 4.0</p>
+              <p class="price">$89.99</p>
+              <button class="btn btn-primary" data-product-id="9" data-product-name="1TB NVMe SSD" data-product-price="89.99" data-product-image="https://images.unsplash.com/photo-1591488320449-011701bb6704?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="10" data-product-name="Tablet Pro 10.5" data-product-desc="10.5 inch display, 128GB storage, stylus included">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&h=400&fit=crop&q=80" alt="Tablet Pro 10.5" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>Tablet Pro 10.5</h3>
+              <p class="muted">10.5 inch display, 128GB storage, stylus included</p>
+              <p class="price">$299.99</p>
+              <button class="btn btn-primary" data-product-id="10" data-product-name="Tablet Pro 10.5" data-product-price="299.99" data-product-image="https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="11" data-product-name="True Wireless Earbuds" data-product-desc="Active noise cancellation, 24hr battery">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&h=400&fit=crop&q=80" alt="True Wireless Earbuds" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>True Wireless Earbuds</h3>
+              <p class="muted">Active noise cancellation, 24hr battery</p>
+              <p class="price">$79.99</p>
+              <button class="btn btn-primary" data-product-id="11" data-product-name="True Wireless Earbuds" data-product-price="79.99" data-product-image="https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+          <article class="product-card" data-product-id="12" data-product-name="USB-C Hub Multiport" data-product-desc="7-in-1 adapter, HDMI, USB 3.0, SD card reader">
+            <div class="image-container">
+              <img src="https://images.unsplash.com/photo-1625842268584-8f3296236761?w=400&h=400&fit=crop&q=80" alt="USB-C Hub Multiport" loading="lazy" />
+            </div>
+            <div class="card-content">
+              <h3>USB-C Hub Multiport</h3>
+              <p class="muted">7-in-1 adapter, HDMI, USB 3.0, SD card reader</p>
+              <p class="price">$39.99</p>
+              <button class="btn btn-primary" data-product-id="12" data-product-name="USB-C Hub Multiport" data-product-price="39.99" data-product-image="https://images.unsplash.com/photo-1625842268584-8f3296236761?w=400&h=400&fit=crop&q=80">
+                <svg class="btn-cart-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                  <line x1="3" y1="6" x2="21" y2="6"></line>
+                  <path d="M16 10a4 4 0 0 1-8 0"></path>
+                </svg>
+                Add to cart
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3>Get to Know Us</h3>
+          <ul>
+            <li><a href="#">About ShopEase</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press Releases</a></li>
+            <li><a href="#">ShopEase Science</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Connect with Us</h3>
+          <ul>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="#">Twitter</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">LinkedIn</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Make Money with Us</h3>
+          <ul>
+            <li><a href="#">Sell on ShopEase</a></li>
+            <li><a href="#">Sell under ShopEase Accelerator</a></li>
+            <li><a href="#">Become an Affiliate</a></li>
+            <li><a href="#">Advertise Your Products</a></li>
+          </ul>
+        </div>
+        <div class="footer-section">
+          <h3>Let Us Help You</h3>
+          <ul>
+            <li><a href="#">Your Account</a></li>
+            <li><a href="#">Returns Centre</a></li>
+            <li><a href="#">100% Purchase Protection</a></li>
+            <li><a href="#">Help</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="footer-logo">
+          <span class="logo">ShopEase</span>
+        </div>
+        <div class="footer-links">
+          <a href="#">Conditions of Use</a>
+          <a href="#">Privacy Notice</a>
+          <a href="#">Interest-Based Ads</a>
+        </div>
+        <div class="footer-copyright">
+          <p>&copy; 2024 ShopEase. All rights reserved. Built with HTML, CSS & JavaScript.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/cart.js"></script>
+</body>
+</html>
